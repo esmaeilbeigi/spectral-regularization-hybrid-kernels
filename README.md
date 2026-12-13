@@ -57,7 +57,7 @@ If you use this code, please cite the paper:
 @article{Esmaeilbeigi2026HybridKernels,
   title   = {Spectral Regularization via Adaptive Hybrid Kernels: Theory and Controlled Benchmarks in Classical and Deep Kernel Learning},
   author  = {Esmaeilbeigi, Mohsen and Moazami, Davoud and Kiaei, Seyed Faridoddin},
-  journal = {Mathematics and Computer in Simulations},
+  journal = {Mathematics and Computers in Simulation},
   year    = {2026},
   note    = {Under review / to appear}
 }
